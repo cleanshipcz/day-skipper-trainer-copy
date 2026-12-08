@@ -1,6 +1,6 @@
 ---
 name: planning-create-implementation-plan
-description: Break down a project into phases with tasks and timeline
+description: "Break down a project into phases with tasks and timeline"
 argument-hint: <project> [team_size] [timeline] [priorities]
 ---
 

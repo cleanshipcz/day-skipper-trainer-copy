@@ -1,6 +1,6 @@
 ---
 name: docs-write-readme
-description: Create a comprehensive README.md for a project
+description: "Create a comprehensive README.md for a project"
 argument-hint: <project_name> <project_description> [tech_stack] [installation_steps] [usage_examples]
 ---
 

@@ -1,6 +1,6 @@
 ---
 name: docx-export
-description: Convert a .docx document to Markdown with extracted images using the bundled converter script. Use whenever a Word document needs a Markdown export or an existing export needs regenerating after the docx changed.
+description: "Convert a .docx document to Markdown with extracted images using the bundled converter script. Use whenever a Word document needs a Markdown export or an existing export needs regenerating after the docx changed."
 ---
 
 # docx-export

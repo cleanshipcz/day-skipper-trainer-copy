@@ -1,6 +1,6 @@
 ---
 name: refactor-add-error-handling
-description: Add comprehensive error handling and validation
+description: "Add comprehensive error handling and validation"
 argument-hint: <code> <language>
 ---
 
