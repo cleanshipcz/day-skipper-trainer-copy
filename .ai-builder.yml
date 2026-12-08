@@ -1,0 +1,12 @@
+# Settings for ai-builder. Read from the default branch only.
+
+# Run once in a fresh working copy, with network, before any work starts.
+setup:
+  - npm ci
+
+# Run after every work session, without network. Nothing is pushed unless all of them pass.
+# Coverage, the build, browser checks and the Supabase guards are left to CI.
+verify:
+  - npm run lint
+  - npm run typecheck
+  - npm run test -- --run --maxWorkers=1
